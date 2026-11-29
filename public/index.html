@@ -21,6 +21,25 @@
         <h2>Result</h2>
         <pre id="result">Press "Get Quote" to load data.</pre>
       </section>
+
+      <section class="card">
+        <h2>巨潮年报下载</h2>
+        <form id="cninfo-form">
+          <label for="cninfo-symbol">A 股代码</label>
+          <input id="cninfo-symbol" name="symbol" value="600519" maxlength="6" />
+          <label for="cninfo-years">下载年数</label>
+          <select id="cninfo-years" name="years">
+            <option value="5" selected>近 5 年</option>
+            <option value="3">近 3 年</option>
+            <option value="1">近 1 年</option>
+          </select>
+          <div class="actions">
+            <button type="button" id="check-company">检查公司</button>
+            <button type="submit">下载年报</button>
+          </div>
+        </form>
+        <pre id="cninfo-result">输入 6 位股票代码后检查或下载年报。</pre>
+      </section>
     </main>
 
     <script type="module" src="/app.js"></script>

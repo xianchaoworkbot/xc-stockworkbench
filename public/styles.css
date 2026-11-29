@@ -68,3 +68,21 @@ pre {
   white-space: pre-wrap;
   font-family: ui-monospace, Menlo, monospace;
 }
+
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: white;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button + button {
+  background: #1f8a70;
+}
