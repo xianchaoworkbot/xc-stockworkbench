@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stock Workbench</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <h1>Stock Workbench</h1>
+      <p class="subtitle">Start with quote lookup via backend API proxy.</p>
+
+      <form id="quote-form" class="card">
+        <label for="symbol">Symbol</label>
+        <input id="symbol" name="symbol" value="600519" />
+        <button type="submit">Get Quote</button>
+      </form>
+
+      <section class="card">
+        <h2>Result</h2>
+        <pre id="result">Press "Get Quote" to load data.</pre>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
